@@ -60,18 +60,105 @@ section h3 {
 .activity-card {
   margin-bottom: 15px;
   padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #f9f9f9;
+  border: 1px solid #d7def4;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
+  box-shadow: 0 8px 18px rgba(26, 35, 126, 0.08);
 }
 
 .activity-card h4 {
   margin-bottom: 10px;
-  color: #0066cc;
+  color: #1a237e;
 }
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid #c6d1ff;
+  border-radius: 8px;
+  background: #eef2ff;
+}
+
+.participants-title {
+  margin-bottom: 6px;
+  color: #1a237e;
+}
+
+.participants-list {
+  list-style: disc;
+  padding-left: 22px;
+  margin: 0;
+}
+
+.participant-item {
+  margin-bottom: 8px;
+}
+
+.participant-item:last-child {
+  margin-bottom: 0;
+}
+
+.participant-item::marker {
+  color: #3949ab;
+}
+
+.participant-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #dbe3ff;
+  border-radius: 999px;
+  padding: 5px 6px 5px 12px;
+}
+
+.participant-email {
+  color: #263238;
+  word-break: break-word;
+}
+
+.participant-delete-button {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #f2b8b5;
+  background-color: #ffffff;
+  color: #b71c1c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.15s, background-color 0.2s, border-color 0.2s;
+}
+
+.participant-delete-button svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  pointer-events: none;
+}
+
+.participant-delete-button:hover {
+  background-color: #ffebee;
+  border-color: #ef9a9a;
+  transform: translateY(-1px);
+}
+
+.participant-delete-button:focus-visible {
+  outline: 2px solid #1a237e;
+  outline-offset: 2px;
+}
+
+.participants-empty {
+  margin: 0;
+  color: #455a64;
+  font-style: italic;
 }
 
 .form-group {
